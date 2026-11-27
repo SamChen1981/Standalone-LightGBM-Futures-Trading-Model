@@ -14,7 +14,6 @@ import datetime as dt
 import os
 import time
 
-import numpy as np
 import pandas as pd
 
 CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data_cache")
