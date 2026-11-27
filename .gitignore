@@ -60,3 +60,7 @@ pytest_cache/
 build/
 dist/
 *.egg-info/
+# grain_oil 模块
+.venv/
+grain_oil/data_cache/
+grain_oil/results/
